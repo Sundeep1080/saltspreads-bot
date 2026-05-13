@@ -13,7 +13,7 @@ from telegram.error import TelegramError
 #  CONFIGURATION — fill these in
 # ─────────────────────────────────────────────
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8141380202:AAGoQjshvfdz6AHkJSVPP1dVEECWCy7FOZg")
-TELEGRAM_CHANNEL   = os.getenv("TELEGRAM_CHANNEL", "@YourChannelUsername")   # ← change this
+TELEGRAM_CHANNEL   = os.getenv("TELEGRAM_CHANNEL", "@saltspreads")   # ← change this
 NEWSAPI_KEY        = os.getenv("NEWSAPI_KEY", "6b46c9037adc41d481ae2b92fdd7fd34")
 
 FETCH_INTERVAL_MINUTES = 20   # how often to check for news
